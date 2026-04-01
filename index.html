@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Climate Change Awareness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="climate-icon.ico" type="image/x-icon">
+</head>
+<body class="page-home">
+    <header>
+       <nav class="navbar">
+            <h2 class="logo">Climate</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="causes.html" class="active">Causes</a></li>
+                <li><a href="effects.html">Effects</a></li>
+                <li><a href="solutions.html">Solutions</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button id="themeToggle">🌙</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Drastic Climate Changes</h1>
+        <p>Learn about the causes, effects, and solutions of climate change</p>
+    </section>
+
+    <section class="weather">
+        <h2>Check Weather</h2>
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button onclick="getWeather()">Search</button>
+        <div id="weatherResult"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
